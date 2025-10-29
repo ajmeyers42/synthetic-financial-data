@@ -18,6 +18,9 @@ PARALLEL_WORKERS = 24
 os.environ['UPDATE_TIMESTAMPS_ON_LOAD'] = 'true'
 os.environ['ES_BULK_BATCH_SIZE'] = str(BULK_SIZE)
 os.environ['PARALLEL_BULK_WORKERS'] = str(PARALLEL_WORKERS)
+os.environ['ES_ENDPOINT_URL'] = 'https://agentbuilder-b1ef5b.es.us-west2.gcp.elastic-cloud.com'
+os.environ['ES_API_KEY'] = 'YzRleUI1b0JjbXJHMkVKS3RMY0k6c1JNbURYaW5Ra1JrTlFvNGhTS180QQ=='
+
 
 # Add scripts to path
 scripts_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scripts')
